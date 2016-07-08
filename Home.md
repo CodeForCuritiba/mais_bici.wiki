@@ -16,6 +16,8 @@
 * Ciclista/Transporte C
 * Quer começar A
 * Quer começar B
+* Não ciclista A
+* Não ciclista B
 
 --------------------------------------------------------------------------------------------------------
 ## MAPA
@@ -49,6 +51,7 @@ Tipos de entrada:
 * Problemas
   * Buraco
   * Sinalização
+  * Qualidade
 * Acidente (ou quase?) / Situação de risco (via não recomendada?)
 
 ### ROTAS
