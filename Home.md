@@ -21,6 +21,8 @@
 
 --------------------------------------------------------------------------------------------------------
 ## MAPA
+[Exemplo de KML aplicado](https://drive.google.com/open?id=110zJICD08QyJ3ZPfDGaBoae-gkM&usp=sharing)
+
 ### POI {
 * Paraciclos (já deve ter)
 * Bicicletarias
