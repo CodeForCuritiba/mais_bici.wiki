@@ -4,6 +4,10 @@
 [Conjunto de informações levantadas](https://www.mindmeister.com/709692742)
 \* Tem alguma idéia/contribução? Dê uma olhada no mapa.
 
+## Design
+[Memorial descritivo do app/ Danyllo e Leandro PDF 82mb](
+https://drive.google.com/file/d/0B6491fFm2i2XY2ctOU52YjIyWk0/view?usp=sharing)
+
 ## Perfis de usuários / Personas?
 * Turista A
 * Turista B
