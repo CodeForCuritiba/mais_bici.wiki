@@ -95,6 +95,11 @@ Cadastro de usuário:
 - Dados através do cadastro de usuário por e-mail
 - Dados através do cadastro de usuário por rede social
 
+### Social + User Generated Content
+Usar as redes sociais como plataforma de divulgação do app, através de UGC.
+O usuário pode compartilhar nas suas redes a distância percorrida e uma foto do dia, junto com uma logo do Mais Bici. 
+Exemplo do app Nike +: (https://pbs.twimg.com/media/CqTZOKSWIAAtN1N.jpg)
+(http://www.iclarified.com/images/news/50392/237128/237128.jpg)
 --------------------------------------------------------------------------------------------------------
 ## Política de privacidade / Termos de uso
 
